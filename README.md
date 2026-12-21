@@ -34,10 +34,10 @@ I'm a computer science undergraduate at **Scaler School of Technology** and **BI
 
 | Platform | Current | Personal best / Progress | Last successful update |
 | :--- | :--- | :--- | :--- |
-| [**Codeforces**](https://codeforces.com/profile/Nisthasarawagi) | Rating — · — | Max 1,264 · Pupil | Resume snapshot |
-| [**LeetCode**](https://leetcode.com/u/NisthaSarawagi/) | **—** solved · Contest rating — | Easy — / Medium — / Hard — · Global rank 576,639 | Profile snapshot · 2026-12-21 |
-| [**CodeChef**](https://www.codechef.com/users/nistha_04) | Rating 1,498 · 2★ | Max — | Resume snapshot |
-| [**AtCoder**](https://atcoder.jp/users/nisthasarawagi) | Rating 416 · 8 Kyu | Max 416 · 16 rated contests | Profile snapshot · 2026-12-21 |
+| [**Codeforces**](https://codeforces.com/profile/Nisthasarawagi) | Rating 1,215 · Pupil | Max 1,264 · Pupil | 2026-12-21 UTC |
+| [**LeetCode**](https://leetcode.com/u/NisthaSarawagi/) | **283** solved · Contest rating 1,421 | Easy 144 / Medium 131 / Hard 8 · Global rank 576,639 | 2026-12-21 UTC |
+| [**CodeChef**](https://www.codechef.com/users/nistha_04) | Rating 1,423 · 2★ | Max 1,566 | 2026-12-21 UTC |
+| [**AtCoder**](https://atcoder.jp/users/nisthasarawagi) | Rating 416 · 8 Kyu | Max 416 · 16 rated contests | 2026-12-21 UTC |
 
 <sub>Updated daily by GitHub Actions. A dash means unavailable; if a source fails, its last successful snapshot remains visible. Ratings are platform-specific and not directly comparable.</sub>
 
@@ -45,9 +45,9 @@ I'm a computer science undergraduate at **Scaler School of Technology** and **BI
 
 | Public repositories | Followers | Stars on original repos | Forks of original repos |
 | :---: | :---: | :---: | :---: |
-| **47** | **—** | **—** | **—** |
+| **48** | **0** | **0** | **6** |
 
-<sub>GitHub snapshot: Profile snapshot · 2026-12-21 · [Contribution activity](https://github.com/nistha-coder#js-contribution-activity)</sub>
+<sub>GitHub snapshot: 2026-12-21 UTC · [Contribution activity](https://github.com/nistha-coder#js-contribution-activity)</sub>
 
 <!-- STATS:END -->
 

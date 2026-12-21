@@ -1,27 +1,40 @@
 {
   "codeforces": {
+    "rating": 1215,
+    "rank": "Pupil",
     "max_rating": 1264,
     "max_rank": "Pupil",
-    "updated": "Resume snapshot"
+    "updated": "2026-12-21 UTC"
   },
   "leetcode": {
+    "solved": 283,
+    "easy": 144,
+    "medium": 131,
+    "hard": 8,
     "global_rank": 576639,
-    "updated": "Profile snapshot · 2026-12-21"
+    "contest_rating": 1421,
+    "contests": 2,
+    "updated": "2026-12-21 UTC"
   },
   "codechef": {
-    "rating": 1498,
+    "rating": 1423,
+    "max_rating": 1566,
     "stars": "2★",
-    "updated": "Resume snapshot"
+    "updated": "2026-12-21 UTC"
   },
   "atcoder": {
     "rating": 416,
     "max_rating": 416,
     "rank": "8 Kyu",
+    "global_rank": 37346,
     "contests": 16,
-    "updated": "Profile snapshot · 2026-12-21"
+    "updated": "2026-12-21 UTC"
   },
   "github": {
-    "public_repos": 47,
-    "updated": "Profile snapshot · 2026-12-21"
+    "public_repos": 48,
+    "followers": 0,
+    "stars": 0,
+    "forks": 6,
+    "updated": "2026-12-21 UTC"
   }
 }
