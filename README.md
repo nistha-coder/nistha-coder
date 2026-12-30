@@ -26,9 +26,62 @@ I'm a computer science undergraduate at **Scaler School of Technology** and **BI
 | Backend services, search systems and distributed components | Correctness, scalability and thoughtful architecture |
 | Competitive programming solutions | Efficient algorithms and the reasoning behind them |
 
+<div align="center">
+
+## Tech stack
+
+**Languages**
+
+<img src="assets/languages.svg" height="48" alt="Python · Java · JavaScript · C · SQL" /><br/>
+<sub>Python · Java · JavaScript · C · SQL</sub>
+
+**Frontend**
+
+<img src="assets/frontend.svg" height="48" alt="React · HTML · CSS · Tailwind CSS" /><br/>
+<sub>React · HTML · CSS · Tailwind CSS</sub>
+
+**Backend**
+
+<img src="assets/backend.svg" height="48" alt="FastAPI · Django · Node.js · Express · Spring Boot · REST APIs" /><br/>
+<sub>FastAPI · Django · Node.js · Express · Spring Boot · REST APIs</sub>
+
+**Databases & vector search**
+
+<img src="assets/databases.svg" height="48" alt="PostgreSQL · MySQL · MongoDB · Chroma · Qdrant" /><br/>
+<sub>PostgreSQL · MySQL · MongoDB · Chroma · Qdrant</sub>
+
+**AI & machine learning**
+
+<img src="assets/ml.svg" height="48" alt="PyTorch · scikit-learn · DistilBERT · NLP · RAG" /><br/>
+<sub>PyTorch · scikit-learn · DistilBERT · NLP · RAG</sub>
+
+**Developer tools**
+
+<img src="assets/tools.svg" height="48" alt="Git · GitHub · Docker · Linux · pytest · unittest" /><br/>
+<sub>Git · GitHub · Docker · Linux · pytest · unittest</sub>
+
+</div>
+
 ## Competitive programming
 
-> 1,000+ problems solved across platforms (resume milestone).
+> 1,000+ problems solved across platforms.
+
+### Daily submissions
+
+[![leetcode submission calendar and streaks](assets/leetcode-activity.svg)](https://leetcode.com/u/NisthaSarawagi/)
+
+[![codeforces submission calendar and streaks](assets/codeforces-activity.svg)](https://codeforces.com/profile/Nisthasarawagi)
+
+<sub>Each square is one UTC day. Brighter squares mean more submissions, including repeat attempts. Streaks cover the last 365 days. Today stays open until midnight UTC.</sub>
+
+### Contest ratings
+
+<div align="center">
+<a href="https://leetcode.com/u/NisthaSarawagi/"><img width="49%" src="assets/leetcode-rating.svg" alt="leetcode rating by rated contest" /></a><a href="https://codeforces.com/profile/Nisthasarawagi"><img width="49%" src="assets/codeforces-rating.svg" alt="codeforces rating by rated contest" /></a><br/>
+<a href="https://www.codechef.com/users/nistha_04"><img width="49%" src="assets/codechef-rating.svg" alt="codechef rating by rated contest" /></a><a href="https://atcoder.jp/users/nisthasarawagi"><img width="49%" src="assets/atcoder-rating.svg" alt="atcoder rating by rated contest" /></a><br/>
+</div>
+
+<sub>Each dot marks a rated contest. Each platform has its own rating scale. Select a chart to open my profile.</sub>
 
 <!-- STATS:START -->
 
@@ -63,18 +116,9 @@ I'm a computer science undergraduate at **Scaler School of Technology** and **BI
 
 [Explore all my repositories →](https://github.com/nistha-coder?tab=repositories)
 
-## My toolkit
-
-| Discipline | Technologies |
-| :--- | :--- |
-| Languages | Python · Java · JavaScript · C · SQL |
-| Backend | FastAPI · Django · Node.js · Express · REST APIs · Spring Boot |
-| Frontend | React · HTML · CSS · Tailwind CSS |
-| Data | PostgreSQL · MySQL · MongoDB · Chroma · Qdrant |
-| AI & ML | PyTorch · scikit-learn · DistilBERT · NLP · RAG · Vector Search |
-| Engineering | Git · GitHub · Docker · Linux · pytest · unittest |
-
 ## Beyond the code
+
+Outside of coding, I enjoy travelling and reading books.
 
 - **AXIOM 2026** — Top 50 finalist, competitive programming event at IISc Bengaluru.
 - **Statistella, BASH 8.0** — Finalist, IIT (BHU) Varanasi.

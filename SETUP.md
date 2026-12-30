@@ -27,3 +27,9 @@ If you already initialized the repository with a README, clone it first and copy
 - The type animation and social badges are externally hosted; the README remains readable if those images are unavailable.
 - To edit the text, edit anything outside the `STATS` markers in `README.md`. To test the updater, run `python -m unittest discover -s scripts -p 'test_*.py'`. To regenerate from the local cache without a network connection, run `python scripts/update_profile.py --offline`.
 - Support Router is listed without a repository link because its exact public repository URL was not established. You may link it when it becomes available.
+
+## Coding activity
+
+Run `python scripts/charts.py` to refresh the SVGs. The scheduled workflow runs at 03:17 UTC daily. Charts use public LeetCode calendars, Codeforces submissions, and contest history from all four profiles. A failed source keeps its previous cards. Current streaks include yesterday if today is still empty. The best streak covers the last 365 UTC days. Contest graphs use one point per rated contest.
+
+Technology logos are from [Skill Icons](https://github.com/tandpfun/skill-icons).
